@@ -1,2 +1,2 @@
 # PD3-1
-PU=26_01__Patstavigais_darbs_3
+Dainis Osipovičs, DT1-2
