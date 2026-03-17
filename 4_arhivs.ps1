@@ -1,4 +1,4 @@
-$SourceFile = "C:\Users\A250599DO\Documents\Errors.txt"
+$SourceFile = "$env:USERPROFILE\Documents\Errors.txt"
 $DestinationPath = "."
 
 $Timestamp = Get-Date -Format "yyyy-MM-dd"
